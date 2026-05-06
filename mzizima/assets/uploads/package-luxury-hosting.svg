@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#1b2430"/>
+  <rect x="120" y="150" width="960" height="600" rx="42" fill="#2a3441"/>
+  <circle cx="980" cy="230" r="55" fill="#d7a13d"/>
+  <rect x="220" y="280" width="680" height="110" rx="22" fill="#d7a13d"/>
+  <rect x="220" y="450" width="430" height="28" rx="10" fill="#f3efe4"/>
+  <rect x="220" y="515" width="560" height="28" rx="10" fill="#f3efe4" opacity="0.75"/>
+  <text x="250" y="350" fill="#1b2430" font-size="56" font-family="Outfit, Arial, sans-serif" font-weight="800">Luxury Hosting Package</text>
+</svg>

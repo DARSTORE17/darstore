@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5bf62"/>
+      <stop offset="55%" stop-color="#ef7d57"/>
+      <stop offset="100%" stop-color="#154c79"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="825" cy="220" r="92" fill="#fff0b3" opacity="0.92"/>
+  <path d="M0 610 C210 530 390 670 585 610 C805 545 920 690 1200 590 L1200 900 L0 900 Z" fill="#0b6e4f"/>
+  <path d="M0 700 C160 655 330 755 560 705 C770 660 980 790 1200 720 L1200 900 L0 900 Z" fill="#083b2b"/>
+  <text x="110" y="140" fill="#ffffff" font-size="56" font-family="Outfit, Arial, sans-serif" font-weight="700">Sunset Coastal Tour</text>
+</svg>

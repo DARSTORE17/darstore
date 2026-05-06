@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f4eee3"/>
+  <rect x="90" y="120" width="1020" height="660" rx="34" fill="#ffffff"/>
+  <rect x="150" y="220" width="230" height="390" rx="24" fill="#d7a13d"/>
+  <rect x="420" y="220" width="230" height="390" rx="24" fill="#0b6e4f"/>
+  <rect x="690" y="220" width="230" height="390" rx="24" fill="#f08a5d"/>
+  <circle cx="1020" cy="260" r="70" fill="#1f2933"/>
+  <text x="150" y="160" fill="#1f2933" font-size="54" font-family="Outfit, Arial, sans-serif" font-weight="700">Cultural Market Walk</text>
+</svg>

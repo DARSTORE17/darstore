@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f2ead3"/>
+  <rect y="550" width="1200" height="350" fill="#a56f34"/>
+  <path d="M0 590 C180 520 340 640 560 580 C740 535 930 650 1200 560 L1200 900 L0 900 Z" fill="#7a9439"/>
+  <circle cx="910" cy="180" r="78" fill="#ffdd87"/>
+  <rect x="140" y="410" width="360" height="120" rx="30" fill="#3f2d1d"/>
+  <circle cx="220" cy="400" r="70" fill="#3f2d1d"/>
+  <circle cx="255" cy="350" r="25" fill="#3f2d1d"/>
+  <circle cx="185" cy="350" r="25" fill="#3f2d1d"/>
+  <text x="130" y="150" fill="#1f2933" font-size="56" font-family="Outfit, Arial, sans-serif" font-weight="700">Wildlife Safari Drive</text>
+</svg>

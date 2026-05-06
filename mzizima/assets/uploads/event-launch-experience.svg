@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#11261d"/>
+  <rect x="110" y="130" width="980" height="640" rx="40" fill="#1b4332"/>
+  <rect x="170" y="220" width="860" height="130" rx="26" fill="#d7a13d"/>
+  <rect x="170" y="395" width="520" height="34" rx="12" fill="#f2efe5"/>
+  <rect x="170" y="465" width="650" height="34" rx="12" fill="#f2efe5" opacity="0.8"/>
+  <circle cx="900" cy="520" r="96" fill="#0b6e4f"/>
+  <text x="190" y="305" fill="#11261d" font-size="58" font-family="Outfit, Arial, sans-serif" font-weight="800">Brand Launch Night</text>
+</svg>
